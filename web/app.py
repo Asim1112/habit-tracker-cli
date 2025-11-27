@@ -5,6 +5,10 @@ import os
 from collections import Counter
 import io # Needed for file operations
 
+import sys, os
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
+
+
 # Import refactored functions from feature modules
 from utils.data_loader import get_habit_data_raw, get_logs_data_raw, get_all_habits_as_dict, HABITS_FILE, LOGS_FILE, ensure_file_exists
 from utils.calculations import calculate_completion_rate, get_streak_data
